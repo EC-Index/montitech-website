@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MontiTech | Tech Reviews & Recommendations</title>
+    <meta name="description" content="Honest tech reviews, comparisons and buying guides. Find the best laptops, smartphones, smart home devices and accessories.">
+    <meta name="keywords" content="tech reviews, best laptops, smartphone comparison, smart home, tech deals, buying guide">
+    <meta name="author" content="MontiTech">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="MontiTech Tech Reviews">
+    <meta property="og:description" content="Expert tech reviews and recommendations to help you make smarter buying decisions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://montitech.de/tech">
+    
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-primary: #fafafa;
+            --bg-card: #ffffff;
+            --accent: #ff6b35;
+            --accent-hover: #e55a2b;
+            --text-primary: #1a1a2e;
+            --text-secondary: #64748b;
+            --border: #e2e8f0;
+            --success: #10b981;
+            --star: #fbbf24;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--bg-card);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, var(--accent), #ff8c5a);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a.active {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 107, 53, 0.2);
+            color: var(--accent);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            color: #a0aec0;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .search-box {
+            max-width: 500px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            padding-right: 3.5rem;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .search-box input:focus {
+            outline: none;
+            box-shadow: 0 4px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .search-box button {
+            position: absolute;
+            right: 0.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--accent);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s;
+        }
+
+        .search-box button:hover {
+            background: var(--accent-hover);
+        }
+
+        /* Categories */
+        .categories {
+            padding: 3rem 2rem;
+            background: var(--bg-card);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .categories-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .categories-grid {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding-bottom: 0.5rem;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .category-card {
+            flex: 0 0 auto;
+            background: var(--bg-primary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            text-decoration: none;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .category-card:hover {
+            border-color: var(--accent);
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .category-icon {
+            font-size: 1.5rem;
+        }
+
+        .category-name {
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Main Content */
+        .main-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .section-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .section-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Product Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .product-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            transform: translateY(-4px);
+        }
+
+        .product-image {
+            aspect-ratio: 1;
+            background: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            position: relative;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: var(--accent);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .product-badge.bestseller {
+            background: #7c3aed;
+        }
+
+        .product-badge.deal {
+            background: var(--success);
+        }
+
+        .product-info {
+            padding: 1.25rem;
+        }
+
+        .product-category {
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .product-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .stars {
+            color: var(--star);
+            font-size: 0.9rem;
+        }
+
+        .rating-count {
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+        }
+
+        .product-price {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .price-current {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .price-original {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            text-decoration: line-through;
+        }
+
+        .product-cta {
+            display: block;
+            width: 100%;
+            padding: 0.75rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            text-align: center;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .product-cta:hover {
+            background: var(--accent-hover);
+        }
+
+        /* Comparison Table */
+        .comparison-section {
+            margin-bottom: 4rem;
+        }
+
+        .comparison-table {
+            width: 100%;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 1rem 1.25rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .comparison-table th {
+            background: #f8fafc;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .comparison-table td {
+            font-size: 0.9rem;
+        }
+
+        .table-product {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .table-product-icon {
+            font-size: 1.5rem;
+        }
+
+        .table-product-name {
+            font-weight: 600;
+        }
+
+        .table-check {
+            color: var(--success);
+        }
+
+        .table-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .table-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            color: white;
+            margin-bottom: 4rem;
+        }
+
+        .newsletter h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.75rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .newsletter p {
+            color: #a0aec0;
+            margin-bottom: 1.5rem;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 0.75rem;
+            max-width: 450px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 0.875rem 1.25rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.95rem;
+        }
+
+        .newsletter-form button {
+            padding: 0.875rem 1.5rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            white-space: nowrap;
+        }
+
+        .newsletter-form button:hover {
+            background: var(--accent-hover);
+        }
+
+        /* Trust Badges */
+        .trust-section {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+            padding: 2rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .trust-icon {
+            font-size: 1.5rem;
+        }
+
+        .trust-text {
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Affiliate Disclosure */
+        .disclosure {
+            background: #fef3c7;
+            border: 1px solid #fcd34d;
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-bottom: 2rem;
+            font-size: 0.85rem;
+            color: #92400e;
+        }
+
+        .disclosure strong {
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-primary);
+            color: white;
+            padding: 3rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-brand p {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        .footer-column h4 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-column a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 2rem auto 0;
+            padding-top: 2rem;
+            border-top: 1px solid #334155;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #64748b;
+            font-size: 0.85rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                padding: 3rem 1.5rem;
+            }
+
+            .main-content {
+                padding: 2rem 1rem;
+            }
+
+            .newsletter {
+                padding: 2rem 1.5rem;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .trust-section {
+                gap: 1.5rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+
+            .comparison-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <div class="logo-icon">M</div>
+                MontiTech
+            </a>
+            <ul class="nav-links">
+                <li><a href="/tech" class="active">Tech Reviews</a></li>
+                <li><a href="/tech#laptops">Laptops</a></li>
+                <li><a href="/tech#smartphones">Smartphones</a></li>
+                <li><a href="/tech#smart-home">Smart Home</a></li>
+                <li><a href="/tech#deals">Deals</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">🔥 Updated January 2025</span>
+            <h1>Find the Perfect Tech for Your Needs</h1>
+            <p>Expert reviews, honest comparisons, and curated recommendations to help you make smarter buying decisions.</p>
+            <div class="search-box">
+                <input type="text" placeholder="Search for products, categories, or brands...">
+                <button>
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="categories-container">
+            <div class="categories-grid">
+                <a href="#laptops" class="category-card">
+                    <span class="category-icon">💻</span>
+                    <span class="category-name">Laptops</span>
+                </a>
+                <a href="#smartphones" class="category-card">
+                    <span class="category-icon">📱</span>
+                    <span class="category-name">Smartphones</span>
+                </a>
+                <a href="#smart-home" class="category-card">
+                    <span class="category-icon">🏠</span>
+                    <span class="category-name">Smart Home</span>
+                </a>
+                <a href="#audio" class="category-card">
+                    <span class="category-icon">🎧</span>
+                    <span class="category-name">Audio</span>
+                </a>
+                <a href="#gaming" class="category-card">
+                    <span class="category-icon">🎮</span>
+                    <span class="category-name">Gaming</span>
+                </a>
+                <a href="#accessories" class="category-card">
+                    <span class="category-icon">⌨️</span>
+                    <span class="category-name">Accessories</span>
+                </a>
+                <a href="#cameras" class="category-card">
+                    <span class="category-icon">📷</span>
+                    <span class="category-name">Cameras</span>
+                </a>
+                <a href="#wearables" class="category-card">
+                    <span class="category-icon">⌚</span>
+                    <span class="category-name">Wearables</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="disclosure">
+            <strong>Affiliate Disclosure</strong>
+            As an Amazon Associate, we earn from qualifying purchases. This helps us continue providing free, unbiased reviews. Product prices and availability are accurate as of the date/time indicated and are subject to change.
+        </div>
+
+        <!-- Featured Products -->
+        <section id="featured">
+            <div class="section-header">
+                <h2 class="section-title">🏆 Editor's Choice – January 2025</h2>
+                <a href="#" class="section-link">View all →</a>
+            </div>
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        💻
+                        <span class="product-badge bestseller">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Laptops</span>
+                        <h3 class="product-title">Apple MacBook Air 15" M3 Chip (2024) – 16GB RAM, 512GB SSD</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(2,847 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€1,499.00</span>
+                            <span class="price-original">€1,599.00</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        📱
+                        <span class="product-badge deal">-15%</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Smartphones</span>
+                        <h3 class="product-title">Samsung Galaxy S24 Ultra – 256GB, Titanium Gray</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(4,521 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€1,149.00</span>
+                            <span class="price-original">€1,349.00</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        🎧
+                        <span class="product-badge">Top Rated</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Audio</span>
+                        <h3 class="product-title">Sony WH-1000XM5 Wireless Noise Cancelling Headphones</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(12,384 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€329.00</span>
+                            <span class="price-original">€419.00</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        🏠
+                        <span class="product-badge deal">Deal</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Smart Home</span>
+                        <h3 class="product-title">Amazon Echo Show 10 (3rd Gen) – HD Smart Display with Motion</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(8,129 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€199.99</span>
+                            <span class="price-original">€269.99</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="comparison-section" id="laptops">
+            <div class="section-header">
+                <h2 class="section-title">💻 Best Laptops Comparison 2025</h2>
+            </div>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Display</th>
+                        <th>Processor</th>
+                        <th>RAM</th>
+                        <th>Battery</th>
+                        <th>Price</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="table-product">
+                                <span class="table-product-icon">💻</span>
+                                <span class="table-product-name">MacBook Air M3</span>
+                            </div>
+                        </td>
+                        <td>15.3" Retina</td>
+                        <td>Apple M3</td>
+                        <td>16GB</td>
+                        <td>18 hours</td>
+                        <td><strong>€1,499</strong></td>
+                        <td><a href="#" class="table-link">View →</a></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="table-product">
+                                <span class="table-product-icon">💻</span>
+                                <span class="table-product-name">Dell XPS 15</span>
+                            </div>
+                        </td>
+                        <td>15.6" OLED</td>
+                        <td>Intel i7-13700H</td>
+                        <td>32GB</td>
+                        <td>13 hours</td>
+                        <td><strong>€1,799</strong></td>
+                        <td><a href="#" class="table-link">View →</a></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="table-product">
+                                <span class="table-product-icon">💻</span>
+                                <span class="table-product-name">Lenovo ThinkPad X1</span>
+                            </div>
+                        </td>
+                        <td>14" 2.8K OLED</td>
+                        <td>Intel i7-1365U</td>
+                        <td>16GB</td>
+                        <td>15 hours</td>
+                        <td><strong>€1,649</strong></td>
+                        <td><a href="#" class="table-link">View →</a></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="table-product">
+                                <span class="table-product-icon">💻</span>
+                                <span class="table-product-name">ASUS ROG Zephyrus</span>
+                            </div>
+                        </td>
+                        <td>16" QHD 240Hz</td>
+                        <td>AMD Ryzen 9</td>
+                        <td>32GB</td>
+                        <td>10 hours</td>
+                        <td><strong>€2,199</strong></td>
+                        <td><a href="#" class="table-link">View →</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Smart Home Section -->
+        <section id="smart-home">
+            <div class="section-header">
+                <h2 class="section-title">🏠 Smart Home Essentials</h2>
+                <a href="#" class="section-link">View all →</a>
+            </div>
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        💡
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Lighting</span>
+                        <h3 class="product-title">Philips Hue Starter Kit – 3 Smart Bulbs + Bridge</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(6,234 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€134.99</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        🔔
+                        <span class="product-badge deal">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Security</span>
+                        <h3 class="product-title">Ring Video Doorbell 4 – HD Video, Two-Way Talk</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(15,892 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€159.99</span>
+                            <span class="price-original">€199.99</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        🌡️
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Climate</span>
+                        <h3 class="product-title">Google Nest Learning Thermostat (4th Gen)</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(3,456 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€249.00</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        🔌
+                        <span class="product-badge bestseller">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Plugs</span>
+                        <h3 class="product-title">Amazon Smart Plug – Works with Alexa (4-Pack)</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(42,567 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">€59.99</span>
+                            <span class="price-original">€79.99</span>
+                        </div>
+                        <a href="#" class="product-cta">Check Price on Amazon</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <h2>🔔 Get Weekly Tech Deals</h2>
+            <p>Subscribe to our newsletter and never miss the best tech deals and product launches.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+        <!-- Trust Badges -->
+        <section class="trust-section">
+            <div class="trust-item">
+                <span class="trust-icon">✅</span>
+                <span class="trust-text">Unbiased Reviews</span>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">🔒</span>
+                <span class="trust-text">Secure Shopping</span>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">⚡</span>
+                <span class="trust-text">Updated Daily</span>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">🏆</span>
+                <span class="trust-text">Expert Tested</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="/" class="logo">
+                    <div class="logo-icon">M</div>
+                    MontiTech
+                </a>
+                <p>Your trusted source for tech reviews and recommendations since 2020.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#laptops">Laptops</a></li>
+                    <li><a href="#smartphones">Smartphones</a></li>
+                    <li><a href="#smart-home">Smart Home</a></li>
+                    <li><a href="#audio">Audio</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Buying Guides</a></li>
+                    <li><a href="#">Comparison Tools</a></li>
+                    <li><a href="#">Deal Alerts</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="/imprint">Imprint</a></li>
+                    <li><a href="/privacy">Privacy Policy</a></li>
+                    <li><a href="#">Affiliate Disclosure</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 MontiTech. All rights reserved.</span>
+            <span>As an Amazon Associate we earn from qualifying purchases.</span>
+        </div>
+    </footer>
+</body>
+</html>
